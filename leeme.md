@@ -10,7 +10,8 @@ En la vida real, revisar manualmente millones de movimientos bancarios es imposi
 Comprender cómo el Aprendizaje Semisupervisado (Self-Training) utiliza pocos datos etiquetados para "auto-etiquetar" grandes volúmenes de datos desconocidos.
 Implementar un detector funcional de fraude financiero desde cero usando scikit-learn.
 
-
+## img
+![alt text](image-3.png)
 
 ## Resultados
 ![alt text](image.png)
